@@ -1,0 +1,7 @@
+[project]
+name = "matematics-for-mechanics"
+version = "0.1.0"
+description = "A comprehensive collection of mathematical implementations for mechanics engineering, covering tensor calculus, functional analysis, and variational calculus concepts from CTU coursework"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["numpy>=2.3.3", "pandas>=2.3.3", "sympy>=1.14.0"]
